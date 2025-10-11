@@ -5,7 +5,7 @@ title: 'Backend Developer @Pijar Sekolah'
 jobTitle: 'Backend Developer @Pijar Sekolah'
 company: 'Pijar by Telkom Indonesia'
 location: 'Jakarta'
-duration: 'June 2020 - Now'
+duration: 'June 2020 - July 2025'
 ---
 
 ### Trully Sofware Engineer with Great Teams
@@ -24,6 +24,6 @@ I also capable to maintain repository (20+ repository at pijarsekolah). Doing co
 ### On the non tecnical side
 Pijar Sekolah can be considered as medium teams with total ±50 employees with different big roles (Products, Experience, Developer, Operation and Infra). Each team communicate each other freely on office. Asking something, negotiating features, and presenting result and work.
 
-I'am capable to communicate good enough such as negoitating features within Product Teams to keep inline with timeline / deadline. Discuss with Experience team to make sure design is doable and doesn't have missing journey. Handling custom tickets from user and hotfixing bug reported from Operation teams. Doing production deployment together with infrastucture teams. 
+I'am capable to communicate good enough such as negoitating features within Product Teams to keep inline with timeline / deadline. Discuss with Experience team to make sure design is doable and doesn't have missing journey. Handling custom tickets from user and hotfixing bug reported from Operation teams. Doing production deployment together with infrastucture teams.
 
 I can also handle appoinment / meetings outside teams. Such as collaboration with other products, tribe or company. Being a representative as a developer teams at pijarsekolah.

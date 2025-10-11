@@ -5,11 +5,11 @@ head:
 showcase:
   enable: true
   title: "Hello, I'm Brian"
-  subtitle: "Backend Developer @Pijar Sekolah"
+  subtitle: "Backend Developer @RedSquare Software"
   description: >
-    A person that passionate about Backend Development. Currently work at <a target='_blank' href='https://pijarsekolah.id/'>pijarsekolah.id</a> Digital Platform that provide service for students and teachers in Indonesia. 
+    A person that passionate about Backend Development. Currently work at <a target='_blank' href='https://redsquare.software/'>RedSquare Software</a>. Software solution that solve business problems for government and enterprises.
     <br>
-    My background is primarily as a backend developer. I have 4 years experience working with medium to big teams. Providing performant API that can handle up to 60k concurrent users
+    My background is primarily as a backend developer. I have 5 years experience working with medium to big teams. Providing performant API that can handle up to 60k concurrent users
     <br>
     Meanwhile I have take some hobby or side project like selling API at <a target='_blank' href='https://rapidapi.com/user/brian.rofiq'>RapidAPI</a>
   image:
@@ -25,7 +25,7 @@ showcase:
 
   socialLinks:
     - icon: "linkedin"
-      URL: "https://www.linkedin.com/in/brillant-djaka-irfanuddin-rofiq-3245ba17b/"
+      URL: "https://www.linkedin.com/in/brilliantdjaka"
 
     - icon: "github"
       URL: "https://github.com/brilliantDjaka"
@@ -40,7 +40,7 @@ about:
       I have passion and experience in Sofware Development especially backend. I am a technical person that mostly quiet and focus, but can communicate well with big teams.
     </p>
     <p class="lead">
-      
+
       <br>
       On daily basis, I write restfull API with nodejs, mongodb, redis and kafka that can handle massive users (60k concurrent).
       I have experience maintaining repositories, upgrading dependency and fixing security issues
@@ -50,7 +50,7 @@ about:
   button:
     icon: "icon-smile-fill"
     btnText: "About Me"
-    URL: "https://www.linkedin.com/in/brillant-djaka-irfanuddin-rofiq-3245ba17b/"
+    URL: "https://www.linkedin.com/in/brilliantdjaka"
   image:
     x: "images/who-am-i/user-picture.png"
     _2x: "images/who-am-i/user-picture@2x.png"
@@ -72,22 +72,22 @@ experience:
   enable: true
   title: "Experience"
   description: >
-   Currently has 4 years of experience as a Backend Engineer
+   Currently has 5 years of experience as a Backend Engineer
   button:
     icon: "icon-linkedin-fill"
     btnText: "Linkedin"
-    URL: "https://www.linkedin.com/in/brillant-djaka-irfanuddin-rofiq-3245ba17b/"
+    URL: "https://www.linkedin.com/in/brilliantdjaka"
   # TODO: BIKIN CV / RESUME
   # button2:
   #   icon: "icon-profile-fill"
   #   btnText: "Download My Resume"
   #   URL: "#"
 
-# Client & Work
+# Client & Work (Projects)
 client_and_work:
   title: "Clients & Works"
-  enable: false 
-  
+  enable: false
+
 # testimonial
 testimonial:
   enable: false
@@ -109,7 +109,7 @@ contact:
   #   number: "+555 (11) 123 44 55"
   email:
     title: "Email"
-    email: '<a href="mailto:mail@brilliantdjaka.dev">mail@brilliantdjaka.dev</a>'
+    email: '<a href="mailto:brian.rofiq@gmail.com">brian.rofiq@gmail.com</a>'
   address:
     title: "Address"
     address: "Jakarta, Indonesia"
