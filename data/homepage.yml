@@ -85,8 +85,8 @@ experience:
 
 # Client & Work (Projects)
 client_and_work:
-  title: "Clients & Works"
-  enable: false
+  title: "Projects"
+  enable: true
 
 # testimonial
 testimonial:

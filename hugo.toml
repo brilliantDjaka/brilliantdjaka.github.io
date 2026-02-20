@@ -32,10 +32,10 @@ theme = "adritian-free-hugo-theme"
   URL = "#about"
   weight = 2
 
-  #[[menu.header]]
-  #name = "Portfolio"
-  #URL = "#portfolio"
-  #weight = 3
+  [[menu.header]]
+  name = "Portfolio"
+  URL = "#portfolio"
+  weight = 3
 
   [[menu.header]]
   name = "Experience"
@@ -57,10 +57,6 @@ theme = "adritian-free-hugo-theme"
   URL = "#about"
   weight = 2
 
-  #[[menu.footer]]
-  #name = "Portfolio"
-  #URL = "#portfolio"
-  #weight = 3
 
   [[menu.footer]]
   name = "Contact"
@@ -70,7 +66,7 @@ theme = "adritian-free-hugo-theme"
 
 [params]
 
-  sections = ["showcase", "about", "education", "experience", "client-and-work", "testimonial", "contact", "newsletter"]
+  sections = ["showcase", "about",  "experience", "client-and-work","education", "testimonial", "contact", "newsletter"]
 
   homepageExperienceCount = 6
 
