@@ -1,0 +1,15 @@
+/* Keep the fixed header opaque when the sticky-header script cannot run. */
+.header {
+  background-color: #fff;
+}
+
+@media (prefers-color-scheme: dark) {
+  .header {
+    background-color: #181818;
+  }
+}
+
+/* Offset anchor targets so they are not hidden behind the fixed header. */
+html {
+  scroll-padding-top: 110px;
+}

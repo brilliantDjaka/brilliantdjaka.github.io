@@ -12,6 +12,8 @@ theme = "adritian-free-hugo-theme"
   URL = "css/rad-icons.css"
   [[params.plugins.css]]
   URL = "css/custom.css"
+  [[params.plugins.css]]
+  URL = "css/navbar-fix.css"
 
   # JS Plugins
   [[params.plugins.js]]
