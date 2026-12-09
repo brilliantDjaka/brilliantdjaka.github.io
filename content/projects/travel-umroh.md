@@ -3,13 +3,13 @@ date: '2026-02-21T00:00:00+07:00' # date in which the content is created - defau
 title: 'Mabrur App - Travel Umroh Website'
 draft: false # set to "true" if you want to hide the content 
 
-link: "https://travel-umroh.brilliantdjaka.my.id" # optional URL to link the logo to
+link: "https://umroh-web-production.up.railway.app/" # optional URL to link the logo to
 
 params:
     button:
         icon: "icon-arrow-right"
         btnText: "Demo Site"
-        URL: "https://travel-umroh.brilliantdjaka.my.id"
+        URL: "https://umroh-web-production.up.railway.app/"
     image:  
         x: "images/works/travel-umroh.png"
         _2x: "images/works/travel-umroh.png"
