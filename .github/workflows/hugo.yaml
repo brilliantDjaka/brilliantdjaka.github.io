@@ -79,13 +79,9 @@ jobs:
             hugo-
       - name: Build the site
         run: |
-          # configure-pages reports an http:// base URL while "Enforce HTTPS" is
-          # off; absURL would then emit http:// script tags that browsers block
-          # as mixed content on the https site.
           hugo \
             --gc \
             --minify \
-            --baseURL "https://${{ steps.pages.outputs.host }}${{ steps.pages.outputs.base_path }}/" \
             --cacheDir "${{ runner.temp }}/hugo_cache"
       - name: Cache save
         id: cache-save

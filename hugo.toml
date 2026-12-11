@@ -1,4 +1,4 @@
-baseURL = "https://brilliantdjaka.dev"
+baseURL = "https://brilliantdjaka.my.id/"
 languageCode = "en-us"
 theme = "adritian-free-hugo-theme"
 
@@ -46,7 +46,7 @@ theme = "adritian-free-hugo-theme"
 
   [[menu.header]]
   name = "Blog"
-  URL = "/blog"
+  URL = "https://blog.brilliantdjaka.my.id/"
   weight = 5
 
   [[menu.header]]
