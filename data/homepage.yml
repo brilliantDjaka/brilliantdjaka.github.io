@@ -77,11 +77,10 @@ experience:
     icon: "icon-linkedin-fill"
     btnText: "Linkedin"
     URL: "https://www.linkedin.com/in/brilliantdjaka"
-  # TODO: BIKIN CV / RESUME
-  # button2:
-  #   icon: "icon-profile-fill"
-  #   btnText: "Download My Resume"
-  #   URL: "#"
+  button2:
+    icon: "icon-profile-fill"
+    btnText: "View My Resume"
+    URL: "https://resume.brilliantdjaka.my.id/"
 
 # Client & Work (Projects)
 client_and_work:
